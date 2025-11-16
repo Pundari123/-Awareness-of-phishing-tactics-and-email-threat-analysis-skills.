@@ -1,0 +1,2 @@
+# -Awareness-of-phishing-tactics-and-email-threat-analysis-skills.
+ 1.  **Search:** I safely get a sample from **spam folder** or **security blogs**. 2.  **Extract:** I view the email's **"Original Message"** to copy the raw header data. 3.  **Analyze:** I paste the raw header into a trusted **online analyzer**.Verify: I check the analyzer's output for failed SPF/DKIM and look  to confirm spoofing 
